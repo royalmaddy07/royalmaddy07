@@ -85,6 +85,5 @@ I enjoy reproducing bugs, shipping focused fixes, and learning through thoughtfu
 
 *Happy to connect with developers, researchers, and open-source contributors.*
 
-![Profile views](https://komarev.com/ghpvc/?username=royalmaddy07&style=flat-square&color=blue)
 
 </div>
