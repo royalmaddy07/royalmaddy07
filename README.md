@@ -72,7 +72,7 @@ I enjoy reproducing bugs, shipping focused fixes, and learning through thoughtfu
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=royalmaddy07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="GitHub top languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=royalmaddy07&theme=github_dark" alt="GitHub repositories by language" height="165" />
 <img src="https://streak-stats.demolab.com/?user=royalmaddy07&theme=github-dark-blue&hide_border=true" alt="GitHub streak" height="165" />
 
 </div>
