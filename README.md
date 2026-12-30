@@ -22,7 +22,7 @@
 - ⚙️ Interested in **backend engineering, distributed systems, AI infrastructure, and applied ML**.
 - 🔬 Former **research intern at the University of Galway**, working on explainable AI.
 - 📚 Learning about **system design, asynchronous Python, and production-grade infrastructure**.
-- 🤝 Exploring open-source contributions in the **FOSSASIA** and **Learning Equality** ecosystems.
+- 🤝 Exploring open-source contributions in the **FOSSASIA** ecosystem.
 
 ### 🛠️ Tech stack
 
