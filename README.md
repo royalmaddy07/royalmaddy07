@@ -64,7 +64,7 @@
 
 ### 🌍 Open source
 
-[![Merged PRs](https://img.shields.io/github/search?query=is%3Apr%20is%3Amerged%20author%3Aroyalmaddy07%20-user%3Aroyalmaddy07&label=Merged%20PRs&color=8957e5&style=for-the-badge&logo=github)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07+-user%3Aroyalmaddy07&type=pullrequests)
+[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-1-8957e5?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07+repo%3Afossasia%2Fvisdom)
 
 ### 📊 GitHub at a glance
 
