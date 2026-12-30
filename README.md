@@ -64,15 +64,7 @@
 
 ### 🌍 Open source
 
-I contribute to **[FOSSASIA / Visdom](https://github.com/fossasia/visdom)**, an open-source visualization tool for machine learning experiments. I focus on reproducible bugs, small fixes, and regression tests.
-
-| Contribution | What I worked on | Status |
-| :--- | :--- | :--- |
-| **[AsyncVisdom Windows portability (#2512)](https://github.com/fossasia/visdom/pull/2512)** | Made an offline-client regression test work on Windows by switching from an open temporary file to a temporary directory, while preserving transport and log assertions. | ✅ **Merged** |
-| **[Complex pie chart validation (#2564)](https://github.com/fossasia/visdom/pull/2564)** | Added validation to reject unsupported complex-valued pie chart weights before JSON serialization. | 🔄 Open PR |
-| **[Bar position serialization (#2578)](https://github.com/fossasia/visdom/pull/2578)** | Improved handling of NumPy date/time, timedelta, and bytes values in bar-chart positions. | 🔄 Open PR |
-
-**[View all my pull requests](https://github.com/pulls?q=is%3Apr+author%3Aroyalmaddy07)** · **[Merged contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07)**
+[![Merged PRs](https://img.shields.io/github/search?query=is%3Apr%20is%3Amerged%20author%3Aroyalmaddy07%20-user%3Aroyalmaddy07&label=Merged%20PRs&color=8957e5&style=for-the-badge&logo=github)](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07+-user%3Aroyalmaddy07&type=pullrequests)
 
 ### 📊 GitHub at a glance
 
