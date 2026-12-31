@@ -64,7 +64,7 @@
 
 ### 🌍 Open source
 
-[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-2-8957e5?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07+repo%3Afossasia%2Fvisdom)
+[![Merged PRs](https://img.shields.io/badge/Merged%20PRs-3-8957e5?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aroyalmaddy07+repo%3Afossasia%2Fvisdom)
 
 ### 📊 GitHub at a glance
 
